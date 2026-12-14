@@ -1,0 +1,1 @@
+{"challenge_jobs":3,"detect_budget":2,"holdout_jobs":4,"kinds":[0,1,2,3,4],"late":[0,1],"premium":[1,2],"profiles":{"short":[1,2],"wide":[1,2,3]},"repair_budget":4,"rules":[0,1,2,3],"version":"sg5-1","worlds":{"W01":"wide","W02":"short","W03":"wide","W04":"wide","W05":"wide","W06":"wide","W07":"wide","W08":"short"}}
